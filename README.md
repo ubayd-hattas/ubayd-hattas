@@ -1,6 +1,6 @@
 # Ubayd Hattas
 
-First-year Computer Science, Statistics & Data Science student at the University of Cape Town (expected graduation 2029). I build data products and run small research projects on AI evaluation. Based in Cape Town.
+First-year Computer Science, Statistics & Data Science student at the University of Cape Town. I build data products and run small research projects on AI evaluation. Based in Cape Town.
 
 I am looking for internships and research collaborations in data engineering, machine learning and AI evaluation.
 
