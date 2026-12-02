@@ -1,127 +1,129 @@
 <div align="center">
 
-# Hi, I'm Ubayd Hattas 👋
+# Ubayd Hattas
 
-**Computer Science · Statistics · Data Science @ University of Cape Town**
+**Computer Science, Statistics & Data Science @ University of Cape Town**<br>
+I build data products for South Africa and run small, honest research projects on AI evaluation.
 
-I build data-intensive products and run evidence-driven AI research in South Africa.
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-151d2b?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ubayd.me)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ubayd-hattas/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:uhattas@gmail.com)
+[![Website](https://img.shields.io/badge/ubayd.me-151d2b?style=flat-square&logo=googlechrome&logoColor=white)](https://ubayd.me)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ubayd-hattas/)
+[![Email](https://img.shields.io/badge/uhattas@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:uhattas@gmail.com)
+[![SA Data Hub](https://img.shields.io/badge/sadatahub.tech-0F766E?style=flat-square&logo=databricks&logoColor=white)](https://sadatahub.tech)
+[![Sponsor](https://img.shields.io/badge/Sponsor-EA4AAA?style=flat-square&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/ubayd-hattas)
 
 </div>
 
-## 🚀 About
+---
 
-I'm a Cape Town-based student who learns by shipping useful systems—not just completing tutorials.
+## About
 
-My work sits at the intersection of **software engineering, data, and AI evaluation**. I care about traceable data, reproducible experiments, accessible public tools, and finding the gap between a claim and the evidence behind it.
+I'm a first-year student in Cape Town. Most of what I know I've learned by shipping things: a public statistics site that real people use, a course-review and study platform for UCT students, and small research projects in machine learning and AI evaluation.
 
-- 🇿🇦 Building tools for South African students and citizens
-- 🔬 Researching model behaviour, multilingual AI safety, and evidence collection
-- 🤝 Open to internships, research collaborations, and software/data engineering opportunities
+I care about data you can trace back to its source, software that's useful to people around me, and claims that survive an audit.
 
-## 🏗️ Featured Work
+**Open to:** internships and research collaborations in data engineering, machine learning and AI evaluation.
+
+## What I'm working on now
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### [SA Data Hub](https://github.com/ubayd-hattas/SA_DataHub)
+[sadatahub.tech](https://sadatahub.tech) · solo, since May 2026
 
-**South Africa's official data, explained with source links and plain language.**
+South Africa's official numbers, explained where you live. Figures from Stats SA, the Reserve Bank, SAPS, DBE and the IEC, with every statistic traced to its release.
 
-- Covers **213 municipalities** with Census 2011/2022 comparisons
-- Tracks 2026 local election results and official economic releases
-- Automated source validation prevents unsupported figures from reaching the site
-- CI validates datasets, types, tests, linting, and production builds
+- 213 municipality pages: Census 2011 vs 2022, peer comparisons and 2026 local election results
+- Release explainers for inflation and unemployment, plus a release calendar (with `.ics`)
+- The build fails if any displayed figure is missing its source, and corrections are logged publicly
+- CI runs type-check, lint, Vitest, Python dataset validation and a full build on every PR
 
-🌐 [sadatahub.tech](https://sadatahub.tech)
-
-`Next.js` `TypeScript` `Python` `Tailwind` `Recharts` `Vitest`
+`Next.js 15` `TypeScript` `Tailwind` `Recharts` `Python` `Vitest` `Vercel`
 
 </td>
 <td width="50%" valign="top">
 
 ### [Kwaai](https://github.com/UbaJaz/kwaai)
+UbaJaz · pre-launch
 
-**A course planning and study platform for South African university students.**
+Unofficial course ratings, workload scores and study tools for South African university students, starting at UCT. Not affiliated with any university.
 
-- Parsed **3,160 courses, 1,060 staff, and 156 programmes** from UCT handbooks
-- Anonymous course reviews, timetable planning, DP/marks calculators, and study groups
-- Passwordless university sign-in with moderation, reporting, and audit trails
-- Installable offline PWA with privacy-conscious study tracking
+- About 3,160 courses, 1,060 staff and 156 programmes parsed from UCT's ten 2026 handbooks
+- Anonymous reviews with `@myuct.ac.za` passwordless sign-in, comment screening, reporting, takedowns and a moderator audit log
+- Semester planner (clashes, prerequisites, credits), timetable with calendar feed, marks and DP calculator
+- Study timer with heartbeat-verified hours, streaks, opt-in leaderboards, study groups and an installable offline PWA
 
-`Node.js` `Express` `SQLite` `JavaScript` `Fly.io`
+`Node 22` `Express 5` `SQLite` `JavaScript` `Fly.io`
 
 </td>
 </tr>
 </table>
 
-## 🔬 Research & Hackathons
+## Research and hackathons
 
-| Project | Work | Outcome |
+| Project | Event | What it found |
 |---|---|---|
-| [Building-Age Transfer](https://github.com/ubayd-hattas/Data_Science_Hackathon) | Domain adaptation for satellite-based building-age classification | 🏆 **Best Performance under Low Data Conditions** — UCT Data Science Hackathon |
-| [Beaten by a Cheap Surface Classifier](https://github.com/UbaJaz/Digital_Minds_Research) | Investigated whether language models can predict their own outputs | Apart Research · Digital Minds Sprint |
-| [Evidence Before Erasure](https://github.com/ubayd-hattas/AI_Incident) | Benchmarked evidence-collection policies for AI incident response | Apart × CeSIA Sprint |
-| [AfriGuard](https://github.com/ubayd-hattas/AfriGuard) | Multilingual red-teaming across South African languages | **1,120 responses · 7 languages · 4 models** |
+| **[Building Age Transfer](https://github.com/ubayd-hattas/Data_Science_Hackathon)** | UCT Data Science Hackathon, Sep 2026 · **won Best Performance under Low Data Conditions** | Random Forest transfer model improved when reuse was selected for its domain relevance rather than by raw embedding similarity. |
+| **[Beaten by a Cheap Surface Classifier](https://github.com/UbaJaz/Digital_Minds_Research)** | Apart Research, Digital Minds Sprint, Aug 2026 · with Jaswin | Can an LLM predict its own outputs well enough to judge whether its agent has noticed a prompt-injection attack? |
+| **[Evidence Before Erasure](https://github.com/ubayd-hattas/AI_Incident)** | Apart × CeSIA AI Incident Response Sprint, Sep 2026 | Benchmarked snapshot vs event-driven evidence collection on a 29-incident, seven-agent benchmark. |
+| **[AfriGuard](https://github.com/ubayd-hattas/AfriGuard)** | Global South AI Safety Hackathon, Jun 2026 | 1,120 red-teaming responses across 7 South African languages and 4 models. V3 replaced keyword matching with rubrics and consensus, cutting false positives. |
 
-## 🤝 UbaJaz
+## UbaJaz
 
-I co-run [UbaJaz](https://github.com/UbaJaz) with [Jaswin Chinthala](https://github.com/jaswin-codes), where we turn ambitious ideas into working products and research experiments.
+[UbaJaz](https://github.com/UbaJaz) is the org I run with [Jaswin Chinthala](https://github.com/jaswin-codes) (Mechatronics, UCT), where we build products and research together.
 
-- **[Kwaai](https://github.com/UbaJaz/kwaai)** — course reviews and student planning tools
-- **[ColorHunt](https://github.com/UbaJaz/Color_Hunt_YC1)** — a camera-based party game using CIELAB colour matching
-- **[Digital Minds Research](https://github.com/UbaJaz/Digital_Minds_Research)** — LLM self-prediction research
+- **[Kwaai](https://github.com/UbaJaz/kwaai):** course reviews and study tools for UCT students (above)
+- **[ColorHunt](https://github.com/UbaJaz/Color_Hunt_YC1):** pass-and-play party game where you match real objects to a target colour with your phone camera, scored with CIELAB k-means and CIEDE2000
+- **[Digital Minds Research](https://github.com/UbaJaz/Digital_Minds_Research):** our Apart Research sprint project (above)
 
-## 🧰 More Builds
+## Other builds
 
-- [**TaxiGraph**](https://github.com/ubayd-hattas/TaxiGraph) — a feasibility study for Cape Town's minibus taxi route network
-- [**Trafalgar High School website**](https://github.com/ubayd-hattas/Project-Trafs) — an unpaid redesign proposal for my former school
-- [**ubayd.me**](https://github.com/ubayd-hattas/Ubayds_Website) — portfolio and technical blog
+- **[TaxiGraph](https://github.com/ubayd-hattas/TaxiGraph):** journey planning for Cape Town's minibus taxi network, where every route, stop and fare has to be sourced and verified before it reaches the site
+- **[Trafalgar High School website](https://github.com/ubayd-hattas/Project-Trafs):** an unpaid redesign prototype for my old school (I was Head Boy, Class of 2025), built as a proposal for the principal
+- **[ubayd.me](https://github.com/ubayd-hattas/Ubayds_Website):** my portfolio and blog. `Next.js` `React` `Framer Motion`
 
-## 🛠️ Technologies
+## Skills
 
-**Languages**
-
+**Languages**<br>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
 
-**Full-stack & Data**
-
+**Web**<br>
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+
+**Data and ML**<br>
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
+![Recharts](https://img.shields.io/badge/Recharts-22B5BF?style=flat-square&logo=chartdotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-**Delivery & Tooling**
-
+**Tooling and deployment**<br>
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![Fly.io](https://img.shields.io/badge/Fly.io-24175B?style=flat-square&logo=flydotio&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 
-## 📈 GitHub
+**Practice:** ETL from official releases (Stats SA, SARB, IEC), data provenance and validation, LLM evaluation and red-teaming, preregistered experiments with audit trails, reproducible pipelines and CI/CD.
 
-<div align="center">
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ubayd-hattas&show_icons=true&hide_border=true&theme=tokyonight)](https://github.com/ubayd-hattas)
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ubayd-hattas&layout=compact&hide_border=true&theme=tokyonight)](https://github.com/ubayd-hattas)
-
-</div>
+---
 
 <div align="center">
 
-**Cape Town, South Africa** · [Portfolio](https://ubayd.me) · [LinkedIn](https://www.linkedin.com/in/ubayd-hattas/) · [Email](mailto:uhattas@gmail.com)
+Cape Town, South Africa · [ubayd.me](https://ubayd.me) · [LinkedIn](https://www.linkedin.com/in/ubayd-hattas/) · uhattas@gmail.com
 
 </div>
+```To apply this exactly, I’ll need a confirmation because restoring a file modifies the repository.
