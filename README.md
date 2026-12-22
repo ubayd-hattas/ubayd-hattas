@@ -126,4 +126,3 @@ Unofficial course ratings, workload scores and study tools for South African uni
 Cape Town, South Africa · [ubayd.me](https://ubayd.me) · [LinkedIn](https://www.linkedin.com/in/ubayd-hattas/) · uhattas@gmail.com
 
 </div>
-```To apply this exactly, I’ll need a confirmation because restoring a file modifies the repository.
