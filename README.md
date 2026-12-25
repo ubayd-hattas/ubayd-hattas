@@ -17,7 +17,7 @@ I build data products for South Africa and run small, honest research projects o
 
 ## About
 
-I'm a first-year student in Cape Town. Most of what I know I've learned by shipping things: a public statistics site that real people use, a course-review and study platform for UCT students, and small research projects in machine learning and AI evaluation.
+I'm a first-year student in Cape Town. Most of what I know I've learned by shipping things: a public statistics site that real people use, population estimates for every ward in South Africa, a course-review and study platform for UCT students, and small research projects in machine learning and AI evaluation.
 
 I care about data you can trace back to its source, software that's useful to people around me, and claims that survive an audit.
 
@@ -39,10 +39,27 @@ South Africa's official numbers, explained where you live. Figures from Stats SA
 - The build fails if any displayed figure is missing its source, and corrections are logged publicly
 - CI runs type-check, lint, Vitest, Python dataset validation and a full build on every PR
 
-`Next.js 15` `TypeScript` `Tailwind` `Recharts` `Python` `Vitest` `Vercel`
+`Next.js 16` `TypeScript` `Tailwind` `Recharts` `Python` `Vitest` `Vercel`
 
 </td>
 <td width="50%" valign="top">
+
+### [Ward population estimates](https://github.com/ubayd-hattas/sa-ward-population)
+[sa-ward-population.vercel.app](https://sa-ward-population.vercel.app) · solo, launched December 2026
+
+A model estimate of the 2022 population of each of South Africa's 4,468 wards, from satellite-derived building data. Not an official statistic and not affiliated with Stats SA.
+
+- LightGBM on 44 features per ward, built from open data in Google Earth Engine and trained on Stats SA's ward figures
+- Tested by holding out whole districts: the median estimate differs from Stats SA's figure by 18.0%, against 30.5% for a building-volume baseline
+- A 90% interval on every ward. They are wide, and the site says so
+- Ward map, ward lookup, and CSV and Parquet downloads with a model card
+
+`Python` `LightGBM` `Polars` `GeoPandas` `Earth Engine` `Next.js` `MapLibre`
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
 ### [Kwaai](https://github.com/UbaJaz/kwaai)
 UbaJaz · pre-launch
@@ -64,7 +81,7 @@ Unofficial course ratings, workload scores and study tools for South African uni
 
 | Project | Event | What it found |
 |---|---|---|
-| **[Building Age Transfer](https://github.com/ubayd-hattas/Data_Science_Hackathon)** | UCT Data Science Hackathon, Sep 2026 · **won Best Performance under Low Data Conditions** | Random Forest transfer model improved when reuse was selected for its domain relevance rather than by raw embedding similarity. |
+| **[Building Age Transfer](https://github.com/ubayd-hattas/Data_Science_Hackathon)** | Hack4Dev Data Science Hackathon, Sep 2026 · **won Best Performance under Low Data Conditions** | Random Forest transfer model improved when reuse was selected for its domain relevance rather than by raw embedding similarity. |
 | **[Beaten by a Cheap Surface Classifier](https://github.com/UbaJaz/Digital_Minds_Research)** | Apart Research, Digital Minds Sprint, Aug 2026 · with Jaswin | Can an LLM predict its own outputs well enough to judge whether its agent has noticed a prompt-injection attack? |
 | **[Evidence Before Erasure](https://github.com/ubayd-hattas/AI_Incident)** | Apart × CeSIA AI Incident Response Sprint, Sep 2026 | Benchmarked snapshot vs event-driven evidence collection on a 29-incident, seven-agent benchmark. |
 | **[AfriGuard](https://github.com/ubayd-hattas/AfriGuard)** | Global South AI Safety Hackathon, Jun 2026 | 1,120 red-teaming responses across 7 South African languages and 4 models. V3 replaced keyword matching with rubrics and consensus, cutting false positives. |
@@ -103,6 +120,10 @@ Unofficial course ratings, workload scores and study tools for South African uni
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![LightGBM](https://img.shields.io/badge/LightGBM-2980B9?style=flat-square)
+![Polars](https://img.shields.io/badge/Polars-0075FF?style=flat-square&logo=polars&logoColor=white)
+![GeoPandas](https://img.shields.io/badge/GeoPandas-139C5A?style=flat-square&logo=geopandas&logoColor=white)
+![Google Earth Engine](https://img.shields.io/badge/Google_Earth_Engine-4285F4?style=flat-square&logo=googleearthengine&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
 ![Recharts](https://img.shields.io/badge/Recharts-22B5BF?style=flat-square&logo=chartdotjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
@@ -117,7 +138,7 @@ Unofficial course ratings, workload scores and study tools for South African uni
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 
-**Practice:** ETL from official releases (Stats SA, SARB, IEC), data provenance and validation, LLM evaluation and red-teaming, preregistered experiments with audit trails, reproducible pipelines and CI/CD.
+**Practice:** ETL from official releases (Stats SA, SARB, IEC), data provenance and validation, spatial cross-validation and prediction intervals, LLM evaluation and red-teaming, preregistered experiments with audit trails, reproducible pipelines and CI/CD.
 
 ---
 
